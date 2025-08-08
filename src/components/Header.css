@@ -1,0 +1,99 @@
+/* Base header styling */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #313b51;
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap; /* NEW: Allow wrapping */
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Logo on the left */
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #f3f3f3;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-right: 350px; /* <-- Add this line to shift buttons left */
+}
+
+.nav-buttons button {
+  background-color: #919aaf;
+  color: #13244d;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.90rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  min-width: 10px;
+  text-align: center;
+  flex-shrink: 0;
+ /* prevent text wrapping */
+}
+
+/* Button styling */
+
+.nav-buttons button:hover {
+  background-color: #b8c0d3;
+}
+
+/* Tablet view */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 10px 15px;
+  }
+
+  .logo {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  .nav-buttons {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-buttons button {
+    font-size: 0.85rem;
+    padding: 8px 10px;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1rem;
+  }
+
+  .nav-buttons {
+    justify-content: center;
+  }
+
+  .nav-buttons button {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+}

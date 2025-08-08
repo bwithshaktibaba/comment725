@@ -1,0 +1,51 @@
+.scoreboard-container {
+  background: #1e293b;
+  color: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 20px auto;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.teams {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.team {
+  margin: 0 8px;
+}
+
+.score-details {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 16px;
+}
+
+.score-block {
+  text-align: center;
+}
+
+.label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.value {
+  font-size: 1.2rem;
+}
+
+.batting-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.bowler-info {
+  text-align: center;
+}
